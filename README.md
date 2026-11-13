@@ -4,7 +4,7 @@ Firebase adapters for [AppServices](https://github.com/anvyxhq/AppServices):
 analytics and remote config implementations of the vendor-agnostic ports, so your
 app depends on the protocols while Firebase stays isolated here.
 
-[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![Swift](https://img.shields.io/badge/Swift-6.2+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-blue.svg)](https://developer.apple.com/ios/)
 [![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
@@ -19,6 +19,8 @@ app depends on the protocols while Firebase stays isolated here.
 ```swift
 .package(url: "https://github.com/anvyxhq/AppServicesFirebase.git", branch: "main")
 ```
+
+> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
 
 Call `FirebaseApp.configure()` at launch and add your `GoogleService-Info.plist`.
 
@@ -39,7 +41,7 @@ if config.bool("new_paywall", default: false) { showNewPaywall() }
 
 ## Requirements
 
-- iOS 17+ · Swift 5.9+ · Firebase iOS SDK 11+
+- iOS 17+ · Swift 6.2+ (Xcode 26+) · Firebase iOS SDK 11+
 
 ## License
 
