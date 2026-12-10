@@ -20,7 +20,7 @@ app depends on the protocols while Firebase stays isolated here.
 .package(url: "https://github.com/anvyxhq/AppServicesFirebase.git", branch: "main")
 ```
 
-> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
+> The latest tagged release uses the old module names, not the `Anvyx*` names. Use the `main` branch until the next tagged release.
 
 Call `FirebaseApp.configure()` at launch and add your `GoogleService-Info.plist`.
 
